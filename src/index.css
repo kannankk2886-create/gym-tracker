@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CRED-inspired minimal color palette */
+:root {
+  --bg: #0d0d17;
+  --bg-elevated: #161622;
+  --fg: #e8e8f0;
+  --muted: #6e6e86;
+  --accent: #00d4aa;
+  --accent-hover: #00f5c4;
+  --card: #1a1a28;
+  --border: #2a2a3a;
+  --danger: #ff4757;
+}
